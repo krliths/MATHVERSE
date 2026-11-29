@@ -1,5 +1,5 @@
-# MATHVERSE — Proyecto final de Programación Web
-
+# MATHVERSE — Proyecto final de Programación Web II
+Rafael Carlos Alfaro Barradas
 Sitio educativo de temática matemática desarrollado con HTML5, CSS3, Bootstrap 5 y JavaScript.
 
 ## Estructura
